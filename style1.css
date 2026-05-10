@@ -1,0 +1,227 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#050505;
+  color:#fff;
+  font-family:'Inter',sans-serif;
+  padding:40px 20px;
+}
+
+.container{
+  max-width:1300px;
+  margin:auto;
+}
+
+/* HEADER */
+
+.logo{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.logo h1{
+  font-size:72px;
+  font-family:'Cormorant Garamond',serif;
+}
+
+.line{
+  width:120px;
+  height:2px;
+  background:#ff8c1a;
+  margin:15px auto;
+}
+
+/* CARDS */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+  margin-bottom:35px;
+}
+
+.card{
+  background:#111;
+  border-radius:30px;
+  padding:25px;
+  text-align:center;
+  transition:.3s;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.card.active{
+  border:1px solid rgba(255,140,26,0.6);
+  box-shadow:0 0 30px rgba(255,140,26,0.2);
+}
+
+.badge{
+  display:inline-block;
+  color:#ff8c1a;
+  border:1px solid rgba(255,140,26,0.4);
+  border-radius:30px;
+  padding:8px 16px;
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+.drink-img{
+  width:100%;
+  height:280px;
+  object-fit:contain;
+  margin-bottom:20px;
+}
+
+.card h2{
+  font-size:42px;
+  font-family:'Cormorant Garamond',serif;
+  margin-bottom:10px;
+}
+
+.sub{
+  color:#aaa;
+  margin-bottom:20px;
+}
+
+.mini{
+  width:50px;
+  height:2px;
+  background:#ff8c1a;
+  margin:0 auto 20px;
+}
+
+.price{
+  color:#ff8c1a;
+  font-size:34px;
+  font-weight:700;
+}
+
+/* SPECIAL SECTION */
+
+.special{
+  background:#0d0d0d;
+  border-radius:35px;
+  padding:35px;
+  display:grid;
+  grid-template-columns:380px 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.food-img{
+  width:100%;
+  border-radius:25px;
+}
+
+.tag{
+  color:#ff8c1a;
+  letter-spacing:4px;
+  margin-bottom:15px;
+  text-transform:uppercase;
+}
+
+.special h3{
+  font-size:62px;
+  font-family:'Cormorant Garamond',serif;
+  margin-bottom:20px;
+}
+
+.lead{
+  color:#ccc;
+  font-size:24px;
+  margin-bottom:25px;
+}
+
+.desc{
+  color:#888;
+  line-height:1.8;
+  font-size:18px;
+  margin-bottom:35px;
+}
+
+.btn{
+  display:inline-block;
+  padding:18px 35px;
+  border-radius:50px;
+  border:1px solid rgba(255,140,26,0.5);
+  color:#ff8c1a;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#ff8c1a;
+  color:#000;
+}
+
+/* FOOTER */
+
+footer{
+  margin-top:40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#888;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+footer nav{
+  display:flex;
+  gap:30px;
+}
+
+footer nav a{
+  color:#aaa;
+  text-decoration:none;
+}
+
+.socials{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.circle{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  border:1px solid rgba(255,140,26,0.4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#ff8c1a;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+  .cards{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .special{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:700px){
+
+  .cards{
+    grid-template-columns:1fr;
+  }
+
+  .logo h1{
+    font-size:50px;
+  }
+
+  .special h3{
+    font-size:40px;
+  }
+
+}
